@@ -1,6 +1,6 @@
-# Introduction to Kotlin Programming Language
+# Introduction to Kotlin
 
-### Using Kotlin Compiler to run a program instead of IDE
+## Using Kotlin Compiler to run a program instead of IDE
 
 ### Windows
 
@@ -9,6 +9,7 @@
 3. Navigat to path ` kotlin-compiler-1.5.30\kotlinc\bin` using command prompt
 4. Type `kotlinc` and hit enter, you will see the compiler starts REPL mode.
 
+***
 
 ## Hello World
 
@@ -22,9 +23,7 @@ fun main() {
 
 Naming function with the name `main` is special. It is an entry point to the Kotlin program.
 
-
 ***
-
 
 ## Coding conventions
 
@@ -99,5 +98,8 @@ class MyFavouriteVeryLongClassHolder :
 fun abs(number: Int) = number
 ```
 
+***
+
+## Kotlin file Skeleton
 
 
