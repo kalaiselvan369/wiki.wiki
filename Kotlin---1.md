@@ -1,6 +1,6 @@
 # Introduction to Kotlin Programming Language
 
-## Using Kotlin Compiler to run a program instead of IDE
+### Using Kotlin Compiler to run a program instead of IDE
 
 ### Windows
 
