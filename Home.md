@@ -1,3 +1,2 @@
-Welcome to technical articles related to Software programming
+Kotlin Basics
 
-Author: Kalaiselvan.C
